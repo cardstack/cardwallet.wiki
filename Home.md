@@ -1,1 +1,10 @@
-Welcome to the cardwallet wiki!
+## Libraries/APIs Used
+
+* [blockscout](https://blockscout.com/poa/xdai/)
+	* Used for gas prices
+	* The rainbow wallet app uses [etherscan](https://etherscan.io) instead, but the previous Cardstack dev team switched it to use block scout
+* [defipulse](https://docs.defipulse.com)
+	* Used for gas prices
+	* Fallback in case blockscout API calls fail
+* [web3](https://web3js.readthedocs.io/en/v1.3.4/)
+* [@ethersproject](https://github.com/ethers-io/ethers.js/)
