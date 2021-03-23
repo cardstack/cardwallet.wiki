@@ -8,6 +8,8 @@
 	* Fallback in case blockscout API calls fail
 * [web3](https://web3js.readthedocs.io/en/v1.3.4/)
 * [@ethersproject](https://github.com/ethers-io/ethers.js/)
+* [wyre](https://docs.sendwyre.com/docs/general)
+  * Used for payments
 
 ## Cardstack Architecture
 
