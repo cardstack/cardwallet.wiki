@@ -10,6 +10,7 @@
 * [@ethersproject](https://github.com/ethers-io/ethers.js/)
 * [wyre](https://docs.sendwyre.com/docs/general)
   * Used for payments
+* [react-native-payments](https://github.com/naoufal/react-native-payments)
 
 ## Cardstack Architecture
 
