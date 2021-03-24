@@ -11,6 +11,9 @@
 * [wyre](https://docs.sendwyre.com/docs/general)
   * Used for payments
 * [react-native-payments](https://github.com/naoufal/react-native-payments)
+* https://relay-staging.stack.cards
+* https://safe-transaction.xdai.gnosis.io
+* https://docs.gnosis.io/safe/docs/services_relay/
 
 ## Cardstack Architecture
 
