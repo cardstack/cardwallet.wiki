@@ -1,5 +1,3 @@
-## Libraries/APIs Used
-
 * [blockscout](https://blockscout.com/poa/xdai/)
 	* Used for gas prices
 	* The rainbow wallet app uses [etherscan](https://etherscan.io) instead, but the previous Cardstack dev team switched it to use block scout
