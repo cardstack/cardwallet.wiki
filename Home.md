@@ -15,13 +15,14 @@
 * https://safe-transaction.xdai.gnosis.io
 * https://docs.gnosis.io/safe/docs/services_relay/
 
-## Cardstack Architecture
+## User Flows
+
+![User Scenarios@2x-2](https://user-images.githubusercontent.com/17347720/112525334-06797f00-8d5e-11eb-810b-fd57bdb2b428.png)
+
+## Architecture
 
 ![CoryDiagram](https://user-images.githubusercontent.com/17347720/112039956-d766d180-8b01-11eb-8c26-fbcf6dd0bb86.png)
 
 ## Documents
 
 [CARD_Protocol_Sequences_DRAFT_2020-10-26.pdf](https://github.com/cardstack/cardwallet/files/6205754/CARD_Protocol_Sequences_DRAFT_2020-10-26.pdf)
-
-
-
