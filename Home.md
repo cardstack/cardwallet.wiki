@@ -17,7 +17,7 @@
 
 ## User Flows
 
-![User Scenarios@2x-2](https://user-images.githubusercontent.com/17347720/112525334-06797f00-8d5e-11eb-810b-fd57bdb2b428.png)
+![User Scenarios@2x](https://user-images.githubusercontent.com/17347720/112532869-928fa480-8d66-11eb-8a2f-08efb76fd7b5.png)
 
 ## Architecture
 
@@ -25,4 +25,5 @@
 
 ## Documents
 
+[Glossary](https://github.com/cardstack/card-pay/blob/refactor-code/glossary.md)
 [CARD_Protocol_Sequences_DRAFT_2020-10-26.pdf](https://github.com/cardstack/cardwallet/files/6205754/CARD_Protocol_Sequences_DRAFT_2020-10-26.pdf)
