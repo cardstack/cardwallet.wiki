@@ -19,4 +19,9 @@
 
 ![CoryDiagram](https://user-images.githubusercontent.com/17347720/112039956-d766d180-8b01-11eb-8c26-fbcf6dd0bb86.png)
 
+## Documents
+
+[CARD_Protocol_Sequences_DRAFT_2020-10-26.pdf](https://github.com/cardstack/cardwallet/files/6205754/CARD_Protocol_Sequences_DRAFT_2020-10-26.pdf)
+
+
 
