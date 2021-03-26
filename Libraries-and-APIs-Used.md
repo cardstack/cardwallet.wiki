@@ -12,3 +12,5 @@
 * https://relay-staging.stack.cards
 * https://safe-transaction.xdai.gnosis.io
 * https://docs.gnosis.io/safe/docs/services_relay/
+* [POC Relay Service](http://13.229.209.209/)
+* [Hosted Gnosis transaction service](https://safe-transaction.xdai.gnosis.io/)
