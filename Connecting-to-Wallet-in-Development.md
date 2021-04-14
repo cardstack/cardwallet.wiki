@@ -4,7 +4,7 @@ If you are the simulator/emulator, you can copy the URI to clipboard to paste in
 Click "Connect" and then choose "WalletConnect". Once connected, wallet should appear on the list.
 
 From the device: 
-https://www.loom.com/share/7a222d3582e24d4786b889af03c88276?sharedAppSource=personal_library
+https://www.loom.com/share/7a222d3582e24d4786b889af03c88276
 
 From the simulator:
 https://www.loom.com/share/6cc51214342c4748943b8f2063c8e4c7
