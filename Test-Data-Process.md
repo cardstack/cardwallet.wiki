@@ -1,8 +1,6 @@
 # Addresses
 
 * Kovan DAI Token - `0x4F96Fe3b7A6Cf9725f59d353F723c1bDb64CA6Aa`
-* Home bridge (Sokol) - `0x63AaCB22753d0DF234C32Ff62F5860da233cB360`
-* Foreign bridge (Kovan) - `0xAfbA2216Aae9Afe23FD09Cf5dfe420F6ecdDD04B`
 
 # Set up Metamask Wallet
 
