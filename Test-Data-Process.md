@@ -14,6 +14,5 @@
 
 # Bridging
 
-1. Approve bridge to operate on your behalf on the DAI token contract
-1. Invoke the relayTokens contract on Kovan foreign bridge mediator
-1. You should now have a Gnosis safe in Sokol with DAI CPXD tokens. You can test this by hitting the following endpoint using the transaction service in Sokol: `https://transactions-staging.stack.cards/api/v1/owners/${YOUR_WALLET_ADDRESS}`
+1. Run the [bridge command](https://github.com/cardstack/cardstack-cli#cardstack-bridge-amount-mnemonic)
+1. View gnosis safes for your wallet address by running the [view safes command](https://github.com/cardstack/cardstack-cli#cardstack-view-safes-mnemonic)
