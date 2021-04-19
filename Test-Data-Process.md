@@ -11,8 +11,3 @@
 1. Use the [Kovan DAI faucet](http://danielszego.blogspot.com/2020/10/how-to-get-test-dai-on-kovan.html) to get KDAI
 1. Add custom token for Kovan DAI in Metamask
 1. View tokens on Kovan network
-
-# Bridging
-
-1. Run the [bridge command](https://github.com/cardstack/cardstack-cli#cardstack-bridge-amount-mnemonic)
-1. View gnosis safes for your wallet address by running the [view safes command](https://github.com/cardstack/cardstack-cli#cardstack-view-safes-mnemonic)
